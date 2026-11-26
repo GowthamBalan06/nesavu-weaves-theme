@@ -1,0 +1,280 @@
+# Copyright (C) 2024 Gowtham B
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Nesavu Weaves 3.0.5\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2024-01-01T00:00:00+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: Nesavu Weaves Theme\n"
+"X-Domain: nesavu-weaves\n"
+
+#. Theme Name
+msgid "Nesavu Weaves"
+msgstr ""
+
+#. Theme URI
+msgid "https://nesavuweaves.com"
+msgstr ""
+
+#. Description
+msgid "Premium saree WooCommerce theme for Nesavu Weaves."
+msgstr ""
+
+#. Author
+msgid "Gowtham B"
+msgstr ""
+
+#: inc/setup.php
+msgid "Primary Menu (desktop + mobile drawer)"
+msgstr ""
+
+#: inc/setup.php
+msgid "Footer – Column 1 (Shop)"
+msgstr ""
+
+#: inc/setup.php
+msgid "Footer – Column 2 (Customer Care)"
+msgstr ""
+
+#: inc/setup.php
+msgid "Footer – Bottom bar legal links"
+msgstr ""
+
+#: inc/setup.php
+msgid "Policy Pages Tabs"
+msgstr ""
+
+#: inc/enqueue.php
+msgid "Added to your bag"
+msgstr ""
+
+#: inc/enqueue.php
+msgid "View bag"
+msgstr ""
+
+#: inc/enqueue.php
+msgid "Saved to your wishlist"
+msgstr ""
+
+#: inc/enqueue.php
+msgid "Removed from your wishlist"
+msgstr ""
+
+#: inc/enqueue.php
+msgid "View wishlist"
+msgstr ""
+
+#: inc/enqueue.php
+msgid "Link copied"
+msgstr ""
+
+#: inc/enqueue.php
+msgid "Searching the looms…"
+msgstr ""
+
+#: inc/enqueue.php
+msgid "No sarees matched your search."
+msgstr ""
+
+#: inc/enqueue.php
+msgid "Please enter a valid 6-digit PIN code."
+msgstr ""
+
+#: inc/enqueue.php
+msgid "Thank you! You will now receive Nesavu Weaves updates."
+msgstr ""
+
+#: inc/enqueue.php
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: header.php
+msgid "Skip to content"
+msgstr ""
+
+#: index.php
+msgid "Journal"
+msgstr ""
+
+#: index.php
+#, php-format
+msgid "Search results for \"%s\""
+msgstr ""
+
+#: index.php
+msgid "Stories from the loom"
+msgstr ""
+
+#: index.php
+msgid "Read story"
+msgstr ""
+
+#: index.php
+msgid "Nothing found"
+msgstr ""
+
+#: index.php
+msgid "Try a different search."
+msgstr ""
+
+#: 404.php
+msgid "Home"
+msgstr ""
+
+#: 404.php
+msgid "Page Not Found (Error 404)"
+msgstr ""
+
+#: 404.php
+msgid "Error 404 · Page Not Found"
+msgstr ""
+
+#: 404.php
+msgid "Search"
+msgstr ""
+
+#: 404.php
+msgid "Search for silk sarees, cotton, kasavu…"
+msgstr ""
+
+#: 404.php
+msgid "Return to Home"
+msgstr ""
+
+#: 404.php
+msgid "Explore All Sarees"
+msgstr ""
+
+#: 404.php
+msgid "Ask us on WhatsApp"
+msgstr ""
+
+#: 404.php
+msgid "Our Collections"
+msgstr ""
+
+#: 404.php
+msgid "Popular Categories to Explore"
+msgstr ""
+
+#: 404.php
+#, php-format
+msgid "%d design"
+msgid_plural "%d designs"
+msgstr[0] ""
+msgstr[1] ""
+
+#: 404.php
+msgid "View Sarees"
+msgstr ""
+
+#: inc/forms.php
+msgid "Subscribers"
+msgstr ""
+
+#: inc/forms.php
+msgid "Subscriber"
+msgstr ""
+
+#: inc/forms.php
+msgid "Enquiries"
+msgstr ""
+
+#: inc/forms.php
+msgid "Enquiry"
+msgstr ""
+
+#: inc/forms.php
+msgid "Thank you!"
+msgstr ""
+
+#: inc/forms.php
+msgid "Please enter a valid email address."
+msgstr ""
+
+#: inc/forms.php
+msgid "Too many attempts. Please try again in a little while."
+msgstr ""
+
+#: inc/forms.php
+msgid "Thank you! You are now part of the Nesavu family."
+msgstr ""
+
+#: inc/forms.php
+msgid "Please fill in your name, a valid email and your message."
+msgstr ""
+
+#: inc/forms.php
+msgid "Thank you – we will reply within one working day."
+msgstr ""
+
+#: inc/forms.php
+msgid "Export subscribers (CSV)"
+msgstr ""
+
+#: inc/forms.php
+msgid "Not allowed."
+msgstr ""
+
+#: inc/seo.php
+msgid "SEO – Title & Description"
+msgstr ""
+
+#: inc/seo.php
+msgid "SEO title"
+msgstr ""
+
+#: inc/seo.php
+msgid "Meta description"
+msgstr ""
+
+#: inc/cookie-consent.php
+msgid "Necessary"
+msgstr ""
+
+#: inc/cookie-consent.php
+msgid "Always on"
+msgstr ""
+
+#: inc/cookie-consent.php
+msgid "Analytics"
+msgstr ""
+
+#: inc/cookie-consent.php
+msgid "Marketing"
+msgstr ""
+
+#: inc/cookie-consent.php
+msgid "Customize"
+msgstr ""
+
+#: inc/cookie-consent.php
+msgid "Cookie Policy"
+msgstr ""
+
+#: inc/cookie-consent.php
+msgid "Necessary only"
+msgstr ""
+
+#: inc/cookie-consent.php
+msgid "Save choices"
+msgstr ""
+
+#: inc/cookie-consent.php
+msgid "Accept all"
+msgstr ""
+
+#: inc/woocommerce/setup.php
+msgid "Place Order"
+msgstr ""
+
+#: inc/woocommerce/setup.php
+msgctxt "breadcrumb"
+msgid "Home"
+msgstr ""

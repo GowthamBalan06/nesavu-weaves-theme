@@ -1,0 +1,127 @@
+{
+	"$schema": "https://schemas.wp.org/wp/6.7/theme.json",
+	"version": 3,
+	"settings": {
+		"appearanceTools": false,
+		"useRootPaddingAwareAlignments": true,
+		"color": {
+			"custom": false,
+			"palette": [
+				{
+					"name": "Primary (Royal Maroon)",
+					"slug": "primary",
+					"color": "#550815"
+				},
+				{
+					"name": "Primary Container",
+					"slug": "primary-container",
+					"color": "#732029"
+				},
+				{
+					"name": "Secondary (Antique Gold)",
+					"slug": "secondary",
+					"color": "#775A19"
+				},
+				{
+					"name": "Secondary Container",
+					"slug": "secondary-container",
+					"color": "#FED488"
+				},
+				{
+					"name": "Surface (Warm Ivory)",
+					"slug": "surface",
+					"color": "#FCF9F8"
+				},
+				{
+					"name": "On Surface",
+					"slug": "on-surface",
+					"color": "#1C1B1B"
+				},
+				{
+					"name": "On Surface Variant",
+					"slug": "on-surface-variant",
+					"color": "#554242"
+				},
+				{
+					"name": "Outline",
+					"slug": "outline",
+					"color": "#887272"
+				},
+				{
+					"name": "Background",
+					"slug": "background",
+					"color": "#FDFBF7"
+				},
+				{
+					"name": "Pure White",
+					"slug": "pure-white",
+					"color": "#FFFFFF"
+				},
+				{
+					"name": "Error",
+					"slug": "error",
+					"color": "#BA1A1A"
+				}
+			]
+		},
+		"typography": {
+			"customFontSize": true,
+			"fontFamilies": [
+				{
+					"name": "Playfair Display",
+					"slug": "playfair-display",
+					"fontFamily": "'Playfair Display', Georgia, serif"
+				},
+				{
+					"name": "Plus Jakarta Sans",
+					"slug": "plus-jakarta-sans",
+					"fontFamily": "'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif"
+				},
+				{
+					"name": "Cinzel",
+					"slug": "cinzel",
+					"fontFamily": "'Cinzel', serif"
+				},
+				{
+					"name": "Cormorant Garamond",
+					"slug": "cormorant-garamond",
+					"fontFamily": "'Cormorant Garamond', serif"
+				}
+			],
+			"fontSizes": [
+				{
+					"name": "Small",
+					"slug": "small",
+					"size": "13px"
+				},
+				{
+					"name": "Medium",
+					"slug": "medium",
+					"size": "15px"
+				},
+				{
+					"name": "Large",
+					"slug": "large",
+					"size": "18px"
+				},
+				{
+					"name": "Extra Large",
+					"slug": "x-large",
+					"size": "24px"
+				}
+			]
+		},
+		"spacing": {
+			"units": [
+				"px",
+				"rem",
+				"em",
+				"%"
+			]
+		},
+		"layout": {
+			"contentSize": "1240px",
+			"wideSize": "1400px"
+		}
+	}
+}

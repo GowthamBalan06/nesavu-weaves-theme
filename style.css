@@ -1,0 +1,18 @@
+/*
+Theme Name: Nesavu Weaves
+Theme URI: https://nesavuweaves.com
+Author: Gowtham B
+Description: Premium saree WooCommerce theme for Nesavu Weaves. Built from the Nesavu Weaves Google Stitch design system (royal maroon, antique gold, warm ivory). Razorpay, Shiprocket, Meta Pixel + Conversions API, GA4 and Google Ads ready. Includes a mega menu, live search, AJAX wishlist, filterable shop, custom product, cart, checkout and account templates, and Elementor (Free) widgets for every homepage and content section. Built-in Supplier Import (Products → Supplier Import) turns supplier WhatsApp albums into products, with the WhatsApp Chrome extension included. New: "One weave, many colours" colour switcher, "Pick a Silk" cards and a WhatsApp to Order button on product pages.
+Version: 3.4.0
+Requires at least: 6.4
+Tested up to: 6.7
+Requires PHP: 7.4
+WC requires at least: 8.5
+WC tested up to: 9.5
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: nesavu-weaves
+Tags: e-commerce, woocommerce, elementor, custom-menu, custom-logo, featured-images, translation-ready
+
+All visual styles live in assets/css/theme.css (compiled Tailwind). See README.md for how to rebuild it.
+*/

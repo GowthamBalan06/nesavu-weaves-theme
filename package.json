@@ -1,0 +1,15 @@
+{
+  "name": "nesavu-weaves",
+  "version": "3.3.1",
+  "private": true,
+  "description": "Build tools for the Nesavu Weaves theme CSS.",
+  "scripts": {
+    "build": "tailwindcss -i ./assets/css/src/main.css -o ./assets/css/theme.css --postcss --minify",
+    "watch": "tailwindcss -i ./assets/css/src/main.css -o ./assets/css/theme.css --postcss --watch"
+  },
+  "devDependencies": {
+    "@tailwindcss/container-queries": "0.1.1",
+    "@tailwindcss/forms": "0.5.9",
+    "tailwindcss": "3.4.17"
+  }
+}
